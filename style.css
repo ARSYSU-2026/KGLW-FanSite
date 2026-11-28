@@ -1,0 +1,160 @@
+body {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 1rem;
+    color: #ffffff;
+    background-color: #060C1C;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: rgb(24, 43, 73);
+    padding: 2rem 1rem;
+    text-align: center;
+    border-bottom: 4px solid #ffffff;
+}
+
+h1, h2, h3 {
+    font-family: "Georgia", "Times New Roman", serif;
+    color: #ffffff;
+    margin-top: 10px;
+}
+
+h1 {
+    font-size: 2rem;
+    color: #00ff1e;
+}
+
+h2 {
+    font-size: 1.5rem;
+    color: #2dfc45;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid rgb(255, 0, 0);
+}
+
+h3 {
+    font-size: 1rem;
+    color: #9cffa8;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+nav a {
+    color: #ffffff;
+    flex-wrap: wrap;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    margin: 5px 5px;
+    border-radius: 10px;
+}
+
+nav a:hover {
+    background-color: #000b28;
+    color: #00ff1e;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 10px;
+}
+
+
+.card {
+    flex: auto;
+    min-width: 250px;
+    padding: 10px;
+    background-color: #182b49;
+    border: 1px solid #00ff13;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+section {
+    background-color: #000000;
+    padding: 20px 30px;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px #111411;
+}
+
+main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 20px;
+    min-height: 50vh;
+}
+
+p {
+    margin-bottom: 1.5rem;
+}
+
+.topic-img {
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    border: 3px solid #00ff1e;
+    border-radius: 12px;
+    display: block;
+    margin: 1.5rem auto;
+}
+
+.gallery {
+    width: 85%;
+    display: grid;
+    gap: 1rem;
+    justify-content: center;
+    margin: 1.5rem auto;
+  
+}
+
+.gallery img {
+    width: 100%;
+    max-width: 600px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #00ff1e;
+}
+
+footer {
+    background-color: #060C1C;
+    color: rgb(255, 255, 255);
+    text-align: left;
+    padding: 10px;
+}
+
+button {
+  display: block;
+  margin: 0 auto;
+  padding: 10px 20px;
+  background-color: rgb(24, 43, 73);
+  color: #ffffff;
+  border: 2px solid #00ff1e;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #8f8f8f;
+}
+
+.answer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+a {
+  color: white;
+}
